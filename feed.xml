@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>香港ひとり、AIと｜医学生の香港大学外科実習日記</title>
+    <link>https://note.com/tomo4ai4life/m/mdb02ab4b2494</link>
+    <atom:link href="https://tmnm622.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>ja</language>
+    <copyright>© 2026 Tomo</copyright>
+    <itunes:author>Tomo｜慶應医学部5年</itunes:author>
+    <itunes:owner>
+      <itunes:name>Tomo｜慶應医学部5年</itunes:name>
+      <itunes:email>stpdgns0622@gmail.com</itunes:email>
+    </itunes:owner>
+    <description>慶應義塾大学医学部5年のTomoが、2027年1月4日から29日まで、香港大学Queen Mary Hospitalの外科で一人で臨床実習をします。慶應の学生を受け入れるのは、この大学にとって今年が初めてです。英語も手技も自信がない平凡な医学生が、毎晩AIに今日の出来事を話しかけ、その対話を日記として配信します。香港の医療現場、海外実習のリアル、AIと一人で向き合う夜の記録です。エピソードは本人の声メモをもとに、AI音声で再構成しています。文字版はnoteで公開中：https://note.com/tomo4ai4life/m/mdb02ab4b2494 X：@med_ai_tomo</description>
+    <itunes:summary>慶應義塾大学医学部5年のTomoが、2027年1月4日から29日まで、香港大学Queen Mary Hospitalの外科で一人で臨床実習をします。慶應の学生を受け入れるのは、この大学にとって今年が初めてです。英語も手技も自信がない平凡な医学生が、毎晩AIに今日の出来事を話しかけ、その対話を日記として配信します。香港の医療現場、海外実習のリアル、AIと一人で向き合う夜の記録です。エピソードは本人の声メモをもとに、AI音声で再構成しています。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education"/>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Personal Journals"/>
+    </itunes:category>
+    <itunes:image href="https://tmnm622.github.io/cover.jpg"/>
+    <image>
+      <url>https://tmnm622.github.io/cover.jpg</url>
+      <title>香港ひとり、AIと｜医学生の香港大学外科実習日記</title>
+      <link>https://note.com/tomo4ai4life/m/mdb02ab4b2494</link>
+    </image>
+
+    <item>
+      <title>第0回｜出発前に</title>
+      <itunes:title>第0回｜出発前に</itunes:title>
+      <description>香港大学Queen Mary Hospital外科実習（2027年1月4日〜29日）を前に、本人が話した声メモをもとにAI音声で再構成したプロローグ。なぜ香港か、不安の正体、現地で得たいもの。
+文字版（note）：https://note.com/tomo4ai4life/n/n33a81746fb1e
+X：@med_ai_tomo</description>
+      <itunes:summary>香港大学Queen Mary Hospital外科実習（2027年1月4日〜29日）を前に、本人が話した声メモをもとにAI音声で再構成したプロローグ。なぜ香港か、不安の正体、現地で得たいもの。</itunes:summary>
+      <enclosure url="https://muse.ai/podcasts/media/1342073685655013/171eb93c-7eae-4655-a57d-610aed27a1eb/ep-812eb35b-5cff-4f87-b89d-138910766d2b.mp3" length="4482174" type="audio/mpeg"/>
+      <guid isPermaLink="false">hk-diary-ep0-2026-12-06</guid>
+      <pubDate>Sat, 05 Dec 2026 19:00:00 GMT</pubDate>
+      <itunes:duration>278</itunes:duration>
+      <itunes:episode>0</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://tmnm622.github.io/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
